@@ -287,10 +287,10 @@ function renderSearchDropdown(rawQuery) {
         <div class="p-4 text-center space-y-1.5">
             <i class="fa-solid fa-magnifying-glass text-xl text-slate-300"></i>
             <p class="text-xs font-bold text-slate-800">No matching gear found for "${rawQuery}"</p>
-            <p class="text-[10px] text-slate-500">Need a custom tackle recommendation? Ask Pappan:</p>
-            <a href="https://wa.me/${STORE_WHATSAPP_NUMBER}?text=Hi%20Pappan,%20I%20am%20looking%20for%20fishing%20gear:%20${encodeURIComponent(rawQuery)}" target="_blank" class="mt-2 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-600 text-white text-[10px] font-bold">
+            <p class="text-[10px] text-slate-500">Need a custom tackle recommendation? Message us:</p>
+            <a href="https://wa.me/${STORE_WHATSAPP_NUMBER}?text=Hi%20Fishing%20Point,%20I%20am%20looking%20for%20fishing%20gear:%20${encodeURIComponent(rawQuery)}" target="_blank" class="mt-2 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-600 text-white text-[10px] font-bold">
                 <i class="fa-brands fa-whatsapp text-xs"></i>
-                <span>Ask Pappan on WhatsApp</span>
+                <span>Ask on WhatsApp</span>
             </a>
         </div>`;
     }
